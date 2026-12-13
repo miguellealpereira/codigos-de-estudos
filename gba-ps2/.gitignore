@@ -1,0 +1,9 @@
+entrada/
+*.iso
+*.gba
+*.elf
+*.bin
+*.sav
+*.zip
+__pycache__/
+USB/
